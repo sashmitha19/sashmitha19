@@ -1,5 +1,4 @@
-## Hi there 👋
-
+Python Full Stack Developer building AI web apps.
 <!--
 **sashmitha19/sashmitha19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
